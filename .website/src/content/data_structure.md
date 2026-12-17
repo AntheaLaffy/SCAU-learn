@@ -19,7 +19,9 @@
 | 2018-2019 | [A 卷](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2018-2019/A卷.doc>) | [A 卷参考答案](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2018-2019/A卷参考答案.doc>) |
 | 2017-2018 | [A 卷](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2017-2018/A卷.doc>) | [A 卷参考答案](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2017-2018/A卷参考答案.doc>) |
 | 2016-2017 | [A 卷](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2016-2017/A卷.doc>) | [A 卷参考答案](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2016-2017/A卷参考答案.docx>) |
+| 2016 | [2016- 数据结构期末考试试卷(A)（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2016/2016- 数据结构期末考试试卷(A).doc>) | - |
 | 2015-2016 | [A 卷](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2015-2016/A卷.doc>) | [A 卷参考答案](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2015-2016/A卷参考答案.doc>) |
+| 2015 | [2015年春季数据结构期末试卷（A卷）（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2015/2015年春季数据结构期末试卷（A卷）.doc>) | - |
 | 2014-2015 | [A 卷](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2014-2015/A卷.doc>) | [A 卷参考答案](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2014-2015/A卷参考答案.doc>) |
 | 2013-2014 | [A 卷](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2013-2014/A卷.doc>) | [A 卷参考答案](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2013-2014/A卷参考答案.doc>) |
 | 2012-2013 | [A 卷](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2012-2013/A卷.doc>) | [A 卷参考答案](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2012-2013/A卷参考答案.doc>) |
@@ -29,7 +31,6 @@
 
 - [试卷（作答版）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/年份不详/试卷（作答版）.pdf>)
 
-## 历年试卷（补充）
+## 习题解答
 
-- [历年试卷/2015/2015年春季数据结构期末试卷（A卷）.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2015/2015年春季数据结构期末试卷（A卷）.doc>)
-- [历年试卷/2016/2016- 数据结构期末考试试卷(A).doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2016/2016- 数据结构期末考试试卷(A).doc>)
+- [数据结构（C语言版）（第2版）-习题答案（学生版）（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/习题解答/数据结构（C语言版）（第2版）-习题答案（学生版）.doc>)

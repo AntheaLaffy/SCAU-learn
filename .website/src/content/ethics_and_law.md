@@ -16,6 +16,17 @@
 - [思修（自己整理的知识点）（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/2018/思修（自己整理的知识点）.docx>)
 - [思修基础复习资料（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/2018/思修基础复习资料.doc>)
 - [思修考试背诵点（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/2018/思修考试背诵点.docx>)
+- [《思想道德修养与法律基础》考试精简版（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/《思想道德修养与法律基础》考试精简版.docx>)
+- [大学思修复习资料大全(知识点,课后题,案例分析...)（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/大学思修复习资料大全(知识点,课后题,案例分析...).doc>)
+- [思修复习资料1（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修复习资料1.doc>)
+- [思修复习资料2（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修复习资料2.doc>)
+- [思修复习资料3（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修复习资料3.doc>)
+- [思修复习资料4（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修复习资料4.doc>)
+- [思修期末复习2018.5.31（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修期末复习2018.5.31.doc>)
+- [思修资料1（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修资料1.doc>)
+- [思修资料2（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修资料2.doc>)
+- [思修资料3（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修资料3.doc>)
+- [思想道德修养与法律基础复习资料（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思想道德修养与法律基础复习资料.doc>)
 
 ## 历年试卷
 
@@ -26,30 +37,12 @@
 - [511560832839_.pic（JPG）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2018/511560832839_.pic.jpg>)
 - [2013－2014学年第一学期（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2018/2013－2014学年第一学期.doc>)
 - [2012－2013学年第二学期（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2018/2012－2013学年第二学期.doc>)
-
-
-## 复习资料（补充）
-
-- [复习资料/《思想道德修养与法律基础》考试精简版.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/《思想道德修养与法律基础》考试精简版.docx>)
-- [复习资料/大学思修复习资料大全(知识点,课后题,案例分析...).doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/大学思修复习资料大全(知识点,课后题,案例分析...).doc>)
-- [复习资料/思修复习资料1.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修复习资料1.doc>)
-- [复习资料/思修复习资料2.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修复习资料2.doc>)
-- [复习资料/思修复习资料3.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修复习资料3.doc>)
-- [复习资料/思修复习资料4.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修复习资料4.doc>)
-- [复习资料/思修期末复习2018.5.31.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修期末复习2018.5.31.doc>)
-- [复习资料/思修资料1.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修资料1.doc>)
-- [复习资料/思修资料2.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修资料2.doc>)
-- [复习资料/思修资料3.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思修资料3.doc>)
-- [复习资料/思想道德修养与法律基础复习资料.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/复习资料/思想道德修养与法律基础复习资料.doc>)
-
-## 历年试卷（补充）
-
-- [历年试卷/2013/13年思修试卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2013/13年思修试卷.doc>)
-- [历年试卷/2014/14年思修试卷（无答案）.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2014/14年思修试卷（无答案）.doc>)
-- [历年试卷/2017/17年思修试卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2017/17年思修试卷.doc>)
-- [历年试卷/2017/思修A华南农业大学期末考试试卷2017.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2017/思修A华南农业大学期末考试试卷2017.docx>)
-- [历年试卷/2018-2019/2018-2019年思修第二学期试卷.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2018-2019/2018-2019年思修第二学期试卷.docx>)
-- [历年试卷/年份不详/思想道德修养与法律基础大题目答案最新版本.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/年份不详/思想道德修养与法律基础大题目答案最新版本.doc>)
+- [13年思修试卷（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2013/13年思修试卷.doc>)
+- [14年思修试卷（无答案）（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2014/14年思修试卷（无答案）.doc>)
+- [17年思修试卷（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2017/17年思修试卷.doc>)
+- [思修A华南农业大学期末考试试卷2017（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2017/思修A华南农业大学期末考试试卷2017.docx>)
+- [2018-2019年思修第二学期试卷（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/2018-2019/2018-2019年思修第二学期试卷.docx>)
+- [思想道德修养与法律基础大题目答案最新版本（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/思想道德与法治/历年试卷/年份不详/思想道德修养与法律基础大题目答案最新版本.doc>)
 
 ---
 

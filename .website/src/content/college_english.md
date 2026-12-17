@@ -63,27 +63,22 @@
 - [新视野大学英语第三版第三册课文翻译（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/课程资料/2018/下学期/新视野大学英语第三版第三册课文翻译.docx>)
 - [新视野大学英语第三版第三册课文翻译（Unit 1）（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/课程资料/2018/下学期/新视野大学英语第三版第三册课文翻译（Unit 1）.docx>)
 
+## 历年试卷
 
-## 复习资料（补充）
-
-- [复习资料/英概Multiple Choice Qs.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/复习资料/英概Multiple Choice Qs.doc>)
-- [复习资料/英概Short Qs.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/复习资料/英概Short Qs.doc>)
-
-## 题库（补充）
-
-- [题库/跨文化交际 学习通 判断题 单选题.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/题库/跨文化交际 学习通 判断题 单选题.pdf>)
-
-## 历年试卷（补充）
-
-- [历年试卷/2017/2017级大学英语II期末考试题型(终稿）[2018春].doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/2017/2017级大学英语II期末考试题型(终稿）[2018春].doc>)
-- [历年试卷/2018/2018 级大学英语III（B级） 期末考试题型及分值.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/2018/2018 级大学英语III（B级） 期末考试题型及分值.doc>)
-- [历年试卷/2019/2019 级大学英语 I（A级）期末考试题型及分值-以此为准.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/2019/2019 级大学英语 I（A级）期末考试题型及分值-以此为准.doc>)
-- [历年试卷/2019/2019年英语四级作文万能模板.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/2019/2019年英语四级作文万能模板.docx>)
-- [历年试卷/年份不详/大学英语I（艺术类）期末综合作业A卷.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/年份不详/大学英语I（艺术类）期末综合作业A卷.docx>)
-- [历年试卷/年份不详/语法小测.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/年份不详/语法小测.docx>)
-- [历年试卷/年份不详/语法小测2.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/年份不详/语法小测2.docx>)
-- [历年试卷/年份不详/语法小测3.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/年份不详/语法小测3.docx>)
+| 学年 | 试卷 | 参考答案 |
+| --- | --- | --- |
+| 2019 | [2019 级大学英语 I（A级）期末考试题型及分值-以此为准（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/2019/2019 级大学英语 I（A级）期末考试题型及分值-以此为准.doc>)<br>[2019年英语四级作文万能模板（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/2019/2019年英语四级作文万能模板.docx>) | - |
+| 2018 | [2018 级大学英语III（B级） 期末考试题型及分值（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/2018/2018 级大学英语III（B级） 期末考试题型及分值.doc>) | - |
+| 年份不详 | [大学英语I（艺术类）期末综合作业A卷（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/年份不详/大学英语I（艺术类）期末综合作业A卷.docx>)<br>[语法小测（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/年份不详/语法小测.docx>)<br>[语法小测2（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/年份不详/语法小测2.docx>)<br>[语法小测3（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/历年试卷/年份不详/语法小测3.docx>) | - |
 
 ---
 
 资料仅供学习交流使用，具体考试范围请以任课教师通知为准。
+## 复习资料
+
+- [英概Multiple Choice Qs（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/复习资料/英概Multiple Choice Qs.doc>)
+- [英概Short Qs（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/复习资料/英概Short Qs.doc>)
+
+## 题库
+
+- [跨文化交际 学习通 判断题 单选题（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/大学英语/题库/跨文化交际 学习通 判断题 单选题.pdf>)

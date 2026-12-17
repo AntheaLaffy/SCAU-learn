@@ -11,10 +11,11 @@
 
 | 学年 | 试卷与资料 | 参考答案 |
 | --- | --- | --- |
+| 2019-2020 | [2019-2020第二学期画法几何与机械制图Ⅱ卷A卷（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2019-2020/2019-2020第二学期画法几何与机械制图Ⅱ卷A卷.pdf>) | - |
 | 2015 | [模拟试卷及答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2015/模拟试卷及答案.pdf>) | - |
 | 2014 | - | [模拟试卷参考答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2014/模拟试卷参考答案.pdf>) |
 | 2011 | [试卷（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2011/试卷.doc>) | - |
-| 2010 | [A卷及答案（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2010/A卷及答案.doc>) | - |
+| 2010 | [A卷及答案（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2010/A卷及答案.doc>)<br>[2010工程制图A试卷及答案（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2010/2010工程制图A试卷及答案.doc>) | - |
 | 2009 | [A卷及答案（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2009/A卷及答案.doc>) | - |
 | 2008 | [试卷及答案（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2008/试卷及答案.doc>) | - |
 | 年份不详 | [机械制图试卷-1（JPG）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/年份不详/机械制图试卷-1.jpg>)<br>[机械制图试卷-2（JPG）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/年份不详/机械制图试卷-2.jpg>)<br>[机械制图试卷-3（JPG）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/年份不详/机械制图试卷-3.jpg>)<br>[机械制图试卷-4（JPG）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/年份不详/机械制图试卷-4.jpg>)<br>[机械制图试卷-5（JPG）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/年份不详/机械制图试卷-5.jpg>)<br>[机械制图试卷-6（JPG）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/年份不详/机械制图试卷-6.jpg>)<br>[试卷（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/年份不详/试卷.doc>) | - |
@@ -32,13 +33,6 @@
 - [第四章组合体的投影（PPT）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/习题解答/第四章组合体的投影.ppt>)
 - [第五章轴测图（PPT）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/习题解答/第五章轴测图.ppt>)
 - [习题解答目录（PPT）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/习题解答/习题解答目录.ppt>)
-
-
-
-## 历年试卷（补充）
-
-- [历年试卷/2010/2010工程制图A试卷及答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2010/2010工程制图A试卷及答案.doc>)
-- [历年试卷/2019-2020/2019-2020第二学期画法几何与机械制图Ⅱ卷A卷.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2019-2020/2019-2020第二学期画法几何与机械制图Ⅱ卷A卷.pdf>)
 
 ---
 
