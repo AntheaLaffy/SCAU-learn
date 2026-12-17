@@ -28,3 +28,8 @@
 ### 年份不详
 
 - [试卷（作答版）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/年份不详/试卷（作答版）.pdf>)
+
+## 历年试卷（补充）
+
+- [历年试卷/2015/2015年春季数据结构期末试卷（A卷）.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2015/2015年春季数据结构期末试卷（A卷）.doc>)
+- [历年试卷/2016/2016- 数据结构期末考试试卷(A).doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/数据结构/历年试卷/2016/2016- 数据结构期末考试试卷(A).doc>)

@@ -20,6 +20,27 @@
 - [2010-2017 年 A 卷合集（含答案）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/Java试题/2010—2017JAVA程序设计A卷试卷+答案.doc>)
 - [《Java 语言程序设计》期末 B 卷（内附答案）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/Java试题/（内附答案）6002《Java语言程序设计》期末试卷B卷.doc>)
 
+
+## 题库（补充）
+
+- [题库/JAVA题库2023版（学生练习用）.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/题库/JAVA题库2023版（学生练习用）.pdf>)
+- [题库/JAVA题库2023版（答案版）.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/题库/JAVA题库2023版（答案版）.pdf>)
+
+## 历年试卷（补充）
+
+- [历年试卷/2016-2017/2016-2017学年第 1 学期秋Java期末考A卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/2016-2017/2016-2017学年第 1 学期秋Java期末考A卷.doc>)
+- [历年试卷/2016/2016秋季Java程序设计期末考试答案(A卷)16K.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/2016/2016秋季Java程序设计期末考试答案(A卷)16K.doc>)
+- [历年试卷/2016/2016秋季Java程序设计期末考试试卷(A卷).doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/2016/2016秋季Java程序设计期末考试试卷(A卷).doc>)
+- [历年试卷/2017/17秋Java期末考A卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/2017/17秋Java期末考A卷.doc>)
+- [历年试卷/2017/2017秋季Java程序设计期末考试试卷(A卷).doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/2017/2017秋季Java程序设计期末考试试卷(A卷).doc>)
+- [历年试卷/2018/订正-2018秋季Java试卷.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/2018/订正-2018秋季Java试卷.pdf>)
+- [历年试卷/2018/订正-2018秋季Java语言程序设计期末考试答案(A卷).pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/2018/订正-2018秋季Java语言程序设计期末考试答案(A卷).pdf>)
+- [历年试卷/2021/2021年春季Java程序设计期末考试试卷(A卷).pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/2021/2021年春季Java程序设计期末考试试卷(A卷).pdf>)
+- [历年试卷/2021/2021年春季Java程序设计期末考试试卷(A卷)答案.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/2021/2021年春季Java程序设计期末考试试卷(A卷)答案.pdf>)
+- [历年试卷/2024/2024春_JAVA_试卷A.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/2024/2024春_JAVA_试卷A.doc>)
+- [历年试卷/年份不详/Java面向对象程序设计-期未试卷-1-参考答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/年份不详/Java面向对象程序设计-期未试卷-1-参考答案.doc>)
+- [历年试卷/年份不详/Java面向对象程序设计-期未试卷-1.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/JAVA/历年试卷/年份不详/Java面向对象程序设计-期未试卷-1.doc>)
+
 ---
 
 资料仅供学习交流使用。教材版本与考试范围可能随教学安排变化，请以任课教师要求为准。

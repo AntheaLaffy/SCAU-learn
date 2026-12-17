@@ -29,6 +29,25 @@
 | 2018 第二学期 | [18二（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/毛概/18二.pdf>) |
 | 2017 第一学期 | [17一（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/毛概/17一.pdf>) |
 
+
+## 复习资料（补充）
+
+- [复习资料/毛概.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/毛概/复习资料/毛概.doc>)
+
+## 题库（补充）
+
+- [题库/毛概.选择题库.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/毛概/题库/毛概.选择题库.docx>)
+- [题库/毛概选择题题库(附答案）.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/毛概/题库/毛概选择题题库(附答案）.docx>)
+- [题库/毛概选择题题库.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/毛概/题库/毛概选择题题库.docx>)
+
+## 历年试卷（补充）
+
+- [历年试卷/2012-2013/2012-2013学年第一学期毛概试卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/毛概/历年试卷/2012-2013/2012-2013学年第一学期毛概试卷.doc>)
+- [历年试卷/2014-2015/14-15学年第一学期毛概试卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/毛概/历年试卷/2014-2015/14-15学年第一学期毛概试卷.doc>)
+- [历年试卷/2017-2018/2017-2018年秋季毛概试卷A答案.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/毛概/历年试卷/2017-2018/2017-2018年秋季毛概试卷A答案.pdf>)
+- [历年试卷/年份不详/毛概、期末考试试卷.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/毛概/历年试卷/年份不详/毛概、期末考试试卷.docx>)
+- [历年试卷/年份不详/毛概试卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/毛概/历年试卷/年份不详/毛概试卷.doc>)
+
 ---
 
 资料仅供学习交流使用，具体考试范围请以任课教师通知为准。

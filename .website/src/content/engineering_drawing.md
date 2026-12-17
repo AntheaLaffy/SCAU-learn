@@ -34,6 +34,12 @@
 - [习题解答目录（PPT）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/习题解答/习题解答目录.ppt>)
 
 
+
+## 历年试卷（补充）
+
+- [历年试卷/2010/2010工程制图A试卷及答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2010/2010工程制图A试卷及答案.doc>)
+- [历年试卷/2019-2020/2019-2020第二学期画法几何与机械制图Ⅱ卷A卷.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/工程制图B/历年试卷/2019-2020/2019-2020第二学期画法几何与机械制图Ⅱ卷A卷.pdf>)
+
 ---
 
 资料仅供学习交流使用，具体考试范围请以任课教师通知为准。

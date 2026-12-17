@@ -11,6 +11,11 @@
 <button class="nav-btn" data-goto="+1">下一章 ➡️</button>
 </div>
 
+
+## 习题解答（补充）
+
+- [习题解答/通信原理复习题(含答案).doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/通信与计算机网络/习题解答/通信原理复习题(含答案).doc>)
+
 ---
 
 <p style="text-align: center; color: #777; margin-top: 50px; font-size: 0.9rem;">

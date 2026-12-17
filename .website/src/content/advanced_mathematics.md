@@ -30,6 +30,41 @@
 | 2011 | [试卷及参考答案（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2011/试卷及参考答案.doc>) | - |
 
 
+
+## 历年试卷（补充）
+
+- [历年试卷/2012/12学年第二学期大学数学2试卷（A卷）.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2012/12学年第二学期大学数学2试卷（A卷）.doc>)
+- [历年试卷/2012/2012高等数学下试题及参考答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2012/2012高等数学下试题及参考答案.doc>)
+- [历年试卷/2013/2013高等数学下试题及参考答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2013/2013高等数学下试题及参考答案.doc>)
+- [历年试卷/2014/2014高等数学下试题及参考答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2014/2014高等数学下试题及参考答案.doc>)
+- [历年试卷/2015/2015春高等数学BⅡBII答案.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2015/2015春高等数学BⅡBII答案.docx>)
+- [历年试卷/2015/2015春高等数学BⅡBII试卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2015/2015春高等数学BⅡBII试卷.doc>)
+- [历年试卷/2015/2015高等数学下试题及参考答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2015/2015高等数学下试题及参考答案.doc>)
+- [历年试卷/2016-2017/2016-17-1华南农业大学大学数学2试卷.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2016-2017/2016-17-1华南农业大学大学数学2试卷.docx>)
+- [历年试卷/2016-2017/2016-17-1华南农业大学大学数学2试卷答案.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2016-2017/2016-17-1华南农业大学大学数学2试卷答案.docx>)
+- [历年试卷/2016/2016春高等数学BⅡBII答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2016/2016春高等数学BⅡBII答案.doc>)
+- [历年试卷/2016/2016春高等数学BⅡBII试卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2016/2016春高等数学BⅡBII试卷.doc>)
+- [历年试卷/2016/2016高等数学下试题及参考答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2016/2016高等数学下试题及参考答案.doc>)
+- [历年试卷/2017-2018/2017-2018-2华南农业大学大学数学2试卷.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2017-2018/2017-2018-2华南农业大学大学数学2试卷.docx>)
+- [历年试卷/2017-2018/2017-2018-2华南农业大学大学数学2试卷答案.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2017-2018/2017-2018-2华南农业大学大学数学2试卷答案.docx>)
+- [历年试卷/2017-2018/2017-2018大学数学2答案.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2017-2018/2017-2018大学数学2答案.docx>)
+- [历年试卷/2017-2018/2017-2018大学数学2试卷.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2017-2018/2017-2018大学数学2试卷.docx>)
+- [历年试卷/2017/2017春高等数学BⅡBII答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2017/2017春高等数学BⅡBII答案.doc>)
+- [历年试卷/2017/2017春高等数学BⅡBII试卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2017/2017春高等数学BⅡBII试卷.doc>)
+- [历年试卷/2017/2017高等数学下试题及参考答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2017/2017高等数学下试题及参考答案.doc>)
+- [历年试卷/2018/2018春BII答案.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2018/2018春BII答案.pdf>)
+- [历年试卷/2018/2018春BII试卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2018/2018春BII试卷.doc>)
+- [历年试卷/2018/2018春高等数学BⅡBII答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2018/2018春高等数学BⅡBII答案.doc>)
+- [历年试卷/2018/2018春高等数学BⅡBII试卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2018/2018春高等数学BⅡBII试卷.doc>)
+- [历年试卷/2019/2019-2020高数BII_A卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2019/2019-2020高数BII_A卷.doc>)
+- [历年试卷/2019/2019-2020高数BII_A卷参考答案.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2019/2019-2020高数BII_A卷参考答案.doc>)
+- [历年试卷/2019/2019春BII试卷答案.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2019/2019春BII试卷答案.pdf>)
+- [历年试卷/2020-2021/20-21高等数学2试题A卷参考答案.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2020-2021/20-21高等数学2试题A卷参考答案.pdf>)
+- [历年试卷/2020/2020春BII答案.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2020/2020春BII答案.pdf>)
+- [历年试卷/2020/2020春bii试卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2020/2020春bii试卷.doc>)
+- [历年试卷/2021/2021春BII答案（A1）.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2021/2021春BII答案（A1）.pdf>)
+- [历年试卷/2021/2021春BII试卷（A1）.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2021/2021春BII试卷（A1）.doc>)
+
 ---
 
 资料仅供学习交流使用，具体考试范围请以任课教师通知为准。

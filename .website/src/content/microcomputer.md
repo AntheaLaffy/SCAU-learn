@@ -40,6 +40,15 @@
 - [8086汇编语言（MHT）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/微机原理/参考资料/8086汇编语言.mht>)
 - [8086指令集（MHT）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/微机原理/参考资料/8086指令集.mht>)
 
+
+## 复习资料（补充）
+
+- [复习资料/华南农业大学微机原理题卷.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/微机原理/复习资料/华南农业大学微机原理题卷.doc>)
+
+## 历年试卷（补充）
+
+- [历年试卷/2009-2010/华南农业大学微机原理课期末试题1_2009-2010微机原理试卷B.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/微机原理/历年试卷/2009-2010/华南农业大学微机原理课期末试题1_2009-2010微机原理试卷B.doc>)
+
 ---
 
 资料仅供学习交流使用，具体考试范围请以任课教师通知为准。

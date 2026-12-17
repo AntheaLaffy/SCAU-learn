@@ -31,6 +31,26 @@
 - [习题 3 解答（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/习题解答/习题03解答.pdf>)
 - [习题 4 解答（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/习题解答/习题04解答.pdf>)
 
+
+## 历年试卷（补充）
+
+- [历年试卷/2014-2015/2014-2015-2线性代数试卷A.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2014-2015/2014-2015-2线性代数试卷A.doc>)
+- [历年试卷/2014-2015/2014-2015-2线性代数试卷A答案和评分标准.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2014-2015/2014-2015-2线性代数试卷A答案和评分标准.doc>)
+- [历年试卷/2015-2016/2015-2016-2线性代数试卷A.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2015-2016/2015-2016-2线性代数试卷A.doc>)
+- [历年试卷/2015-2016/2015-2016-2线性代数试卷A答案与评分标准.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2015-2016/2015-2016-2线性代数试卷A答案与评分标准.doc>)
+- [历年试卷/2017-2018/2017-2018-2线性代数试卷A.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2017-2018/2017-2018-2线性代数试卷A.doc>)
+- [历年试卷/2017-2018/2017-2018-2线性代数试卷A答案与评分标准.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2017-2018/2017-2018-2线性代数试卷A答案与评分标准.doc>)
+- [历年试卷/2018-2019/2018-2019-2线性代数试卷Ａ.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2018-2019/2018-2019-2线性代数试卷Ａ.docx>)
+- [历年试卷/2018-2019/2018-2019-2线性代数试卷Ａ参考答案.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2018-2019/2018-2019-2线性代数试卷Ａ参考答案.docx>)
+- [历年试卷/2018/2018线性代数试卷A.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2018/2018线性代数试卷A.doc>)
+- [历年试卷/2018/2018线性代数试卷A答案与评分标准.doc](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2018/2018线性代数试卷A答案与评分标准.doc>)
+- [历年试卷/2019-2020/2019-2020-2线性代数试卷Ａ.pdf](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2019-2020/2019-2020-2线性代数试卷Ａ.pdf>)
+- [历年试卷/2020-2021/2020-2021-2线性代数试卷A.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2020-2021/2020-2021-2线性代数试卷A.docx>)
+- [历年试卷/2020-2021/2020-2021-2线性代数试卷A参考答案（装订版）.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2020-2021/2020-2021-2线性代数试卷A参考答案（装订版）.docx>)
+- [历年试卷/2021-2022/2021-2022-2线性代数试卷A（参考答案）.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2021-2022/2021-2022-2线性代数试卷A（参考答案）.docx>)
+- [历年试卷/2021-2022/2021-2022-2线性代数试卷Ａ.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2021-2022/2021-2022-2线性代数试卷Ａ.docx>)
+- [历年试卷/2022-2023/2022-2023-2线性代数试卷A（参考答案）.docx](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/线性代数/历年试卷/2022-2023/2022-2023-2线性代数试卷A（参考答案）.docx>)
+
 ---
 
 资料仅供学习交流使用，具体考试范围请以任课教师通知为准。
