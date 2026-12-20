@@ -1,5 +1,7 @@
 # SCAU-learn
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 华南农业大学学习资料整理仓库，收录题库、考试范围、期末试卷、参考答案与部分课程相关资料，方便同学们查找与交流。
 
 仅供学习交流使用，如有侵权或不适合公开的内容，请及时联系删除。
@@ -135,3 +137,7 @@ pnpm run dev
 ## 资料来源
 
 部分课程资料整理自 [lib-SCAU](https://github.com/libscau/lib-SCAU)，原仓库采用 Unlicense。资料本身的相关权利仍归原作者所有。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 许可证。
