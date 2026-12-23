@@ -20,6 +20,7 @@
 | 2024-2025 | [A卷及参考答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2024-2025/A卷及参考答案.pdf>)<br>[2024-2025高等数学AII(A卷)（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2024-2025/2024-2025高等数学AII(A卷).pdf>) | - |
 | 2023-2024 | [A卷及参考答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2023-2024/A卷及参考答案.pdf>)<br>[2023-2024高等数学AII(A卷)（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2023-2024/2023-2024高等数学AII(A卷).doc>) | - |
 | 2022-2023 | [A卷及参考答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2022-2023/A卷及参考答案.pdf>) | - |
+| 2021-2022 | [BⅡ 理工类 A 卷（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2021-2022/BII理工类A卷.pdf>) | - |
 | 2021 | [2021春BII试卷（A1）（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2021/2021春BII试卷（A1）.doc>) | [2021春BII答案（A1）（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2021/2021春BII答案（A1）.pdf>) |
 | 2020-2021 | - | [20-21高等数学2试题A卷参考答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2020-2021/20-21高等数学2试题A卷参考答案.pdf>) |
 | 2020 | [2020春bii试卷（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2020/2020春bii试卷.doc>) | [2020春BII答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数II/历年试卷/2020/2020春BII答案.pdf>) |
