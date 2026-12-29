@@ -114,7 +114,7 @@ export const librarySections: LibrarySection[] = [
       {
         id: 'java',
         title: 'Java 程序设计',
-        summary: '2010-2018 年期末试题与参考答案。',
+        summary: '2010-2025 年期末试题与参考答案。',
         content: java,
         legacyPath: 'docs/java.md',
         keywords: ['Java语言程序设计', 'JAVA程序设计', '期末考试', 'A卷', 'B卷'],
