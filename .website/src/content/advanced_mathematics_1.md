@@ -16,6 +16,18 @@
 
 ## 历年试卷
 
+### BⅠ 理工类（第一学期）
+
+| 学年 | 期末试卷 | 参考答案 |
+| --- | --- | --- |
+| 2025-2026 | [A 卷（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2025-2026/2025-2026高等数学BⅠ(理工类)试卷(A卷).pdf>) | [A 卷参考答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2025-2026/BI理工类A卷参考答案.pdf>) |
+| 2024-2025 | [A 卷（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2024-2025/BI理工类A卷.pdf>) | [A 卷参考答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2024-2025/BI理工类A卷参考答案.pdf>) |
+| 2023-2024 | [A 卷（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2023-2024/BI理工类A卷.pdf>) | [A 卷参考答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2023-2024/BI理工类A卷参考答案.pdf>) |
+| 2022-2023 | - | [A 卷参考答案（开卷，PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2022-2023/BI理工类A卷参考答案.pdf>) |
+| 2021-2022 | [A 卷（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2021-2022/BI理工类A卷.pdf>) | [A 卷参考答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2021-2022/BI理工类A卷参考答案.pdf>) |
+
+### 其他试卷与历年合集
+
 - [高数AI试卷(2004-2016)（RAR）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/高数AI试卷(2004-2016).rar>)
 - [2018-2019高等数学A1（80学时）试卷及参考答案（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/2018-2019高等数学A1（80学时）试卷及参考答案.doc>)
 - [2005年 大学数学 试卷与答案（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2005/2005年 大学数学 试卷与答案.doc>)
@@ -63,7 +75,7 @@
 - [2020高数I（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2020/2020高数I.pdf>)
 - [2021年春 高等数学BII(理工类)试题（试卷A答案）（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2021/2021年春 高等数学BII(理工类)试题（试卷A答案）.doc>)
 - [2021年春 高等数学BII(理工类)试题（试卷A）（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2021/2021年春 高等数学BII(理工类)试题（试卷A）.doc>)
-- [2023-2024高等数学BⅠ期末试卷(A)（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2023-2024/2023-2024高等数学BⅠ期末试卷(A).docx>)
+- [2023-2024高等数学BⅠ期末试卷(A)（经管类，DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2023-2024/2023-2024高等数学BⅠ期末试卷(A).docx>)
 - [2023-2024高等数学BⅠ期末试卷(A)评分标准（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2023-2024/2023-2024高等数学BⅠ期末试卷(A)评分标准.pdf>)
 - [2023-2024高等数学BⅠ试卷(B卷)参考答案（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2023-2024/2023-2024高等数学BⅠ试卷(B卷)参考答案.docx>)
 - [2023-2024高等数学AI试卷（A卷）答案（修改版）（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2023-2024/2023-2024高等数学AI试卷（A卷）答案（修改版）.doc>)
@@ -78,7 +90,6 @@
 - [2024高等数学BⅠ期末试卷(A)（经管类）（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2024/2024高等数学BⅠ期末试卷(A)（经管类）.docx>)
 - [2025-2026高等数学BⅠ(经管类)试卷（DOCX）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2025-2026/2025-2026高等数学BⅠ(经管类)试卷.docx>)
 - [2025-2026高等数学BⅠ(经管类)答案（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2025-2026/2025-2026高等数学BⅠ(经管类)答案.pdf>)
-- [2025-2026高等数学BⅠ(理工类)试卷(A卷)（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2025-2026/2025-2026高等数学BⅠ(理工类)试卷(A卷).pdf>)
 - [2025-2026高等数学AⅠ期末考试试卷(A卷)（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2025-2026/2025-2026高等数学AⅠ期末考试试卷(A卷).pdf>)
 - [2026年春高等数学BII(理工类)A卷（PDF）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/2026/2026年春高等数学BII(理工类)A卷.pdf>)
 - [06大学数学1试卷（A卷）（DOC）](<https://github.com/AntheaLaffy/SCAU-learn/raw/refs/heads/main/高数I/历年试卷/年份不详/06大学数学1试卷（A卷）.doc>)
